@@ -1,6 +1,7 @@
 function Person(props) {
   const { name, age, city } = props;
-
+  // const name = props.name;
+  
   return (
     <div>
       <h1>Person</h1>

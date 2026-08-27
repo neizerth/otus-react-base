@@ -111,7 +111,7 @@ function App() {
                   role="presentation"
                   aria-hidden="true"
                 >
-                  <use href="/icons.svg#bluesky-icon"></use>
+                  <use href="/icons.svg#bluesky-icon"/>
                 </svg>
                 Bluesky
               </a>
